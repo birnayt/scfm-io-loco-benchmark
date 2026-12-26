@@ -2,7 +2,7 @@
 
 **Author:** Lucas Farias Rodrigues (`birnayt`), ORCID: [0009-0006-5816-4771](https://orcid.org/0009-0006-5816-4771)  
 **Contact:** research@birnayt.com | **Version:** v1.0.0 (2026-12-26)  
-**Repository:** [https://github.com/birnayt/scfm-io-loco-benchmark](https://github.com/birnayt/scfm-io-loco-benchmark)  
+**Zenodo DOI:** [10.5281/zenodo.25661831](https://doi.org/10.5281/zenodo.25661831) | **Repository:** [https://github.com/birnayt/scfm-io-loco-benchmark](https://github.com/birnayt/scfm-io-loco-benchmark)  
 **Companion Baseline Study:** [birnayt/io-sc-loco-benchmark](https://github.com/birnayt/io-sc-loco-benchmark) (Zenodo DOI: [10.5281/zenodo.25548308](https://doi.org/10.5281/zenodo.25548308))  
 **License:** Code under MIT; manuscript, figures, and derived evaluation tables under CC BY 4.0.
 

@@ -1,8 +1,11 @@
 # Single-Cell Foundation Models vs Single-Gene CXCL13 (`scfm-io-loco-benchmark`)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25661831.svg)](https://doi.org/10.5281/zenodo.25661831)
+
 **Strict inductive Leave-One-Cohort-Out (LOCO) benchmark of four open-weight single-cell foundation models (`51M` to `368M` parameters) across `1.25M` harmonized clinical immunotherapy single cells, paired with a four-regime evaluation leakage ablation.**
 
 - **Author:** Lucas Farias Rodrigues (`birnayt`), ORCID [0009-0006-5816-4771](https://orcid.org/0009-0006-5816-4771)
+- **Zenodo Archive (Permanent DOI):** [10.5281/zenodo.25661831](https://doi.org/10.5281/zenodo.25661831)
 - **Version:** `v1.0.0`
 - **Manuscript:** [MANUSCRIPT.md](MANUSCRIPT.md) | [MANUSCRIPT.pdf](MANUSCRIPT.pdf)
 - **Builds on:** [`birnayt/io-sc-loco-benchmark`](https://github.com/birnayt/io-sc-loco-benchmark) (Zenodo DOI: [10.5281/zenodo.25548308](https://doi.org/10.5281/zenodo.25548308))
