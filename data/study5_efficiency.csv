@@ -1,0 +1,6 @@
+model,label,params_M,pretrain_cells_M,emb_dim,total_cells_extracted,mean_vocab_cov,cxcl13_in_vocab,wall_sec,gpu_hours,mean_cells_per_sec,peak_vram_gb,fp32_bf16_cos_mean,est_cost_usd_rtx4090
+classical_pca,Classical HVG+PCA,0.0,0.0,128,1245089,,True,575.9,0.16,2162.0,0.0,,0.107
+scgpt_human,scGPT (whole-human),51.3,33.0,512,1245089,0.7621,True,1784.9,0.4958,697.6,10.33,0.999993,0.333
+scgpt_cancer,scGPT (pan-cancer),51.3,5.7,512,1245089,0.7621,True,1750.3,0.4862,711.4,10.33,0.999999,0.326
+geneformer_v2_cancer,Geneformer V2-104M-CLcancer,104.0,104.0,768,1245089,0.5985,True,5888.5,1.6357,211.4,17.19,0.999994,1.098
+transcriptformer,TranscriptFormer (tf_sapiens),368.0,57.0,2048,796543,,True,15377.1,4.2714,51.8,0.0,,2.866
